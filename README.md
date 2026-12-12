@@ -1,3 +1,5 @@
+> Imported copy of [yazanbaker94/AntiGravity-AutoAccept](https://github.com/yazanbaker94/AntiGravity-AutoAccept) by yazanbaker94, kept for reference.
+
 # AntiGravity AutoAccept
 <!-- v3.27.29 sponsor GIF + conversation fix -->
 
